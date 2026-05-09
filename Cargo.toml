@@ -1,0 +1,8 @@
+[package]
+name = "zip-mtime"
+version = "0.1.0"
+edition = "2024"
+
+[dependencies]
+zip = { version = "2", features = ["time", "deflate"] }
+time = { version = "0.3", features = ["std"] }
